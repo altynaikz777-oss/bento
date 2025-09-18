@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: grid;
+        place-content: center;
+      }
+      .container {
+        width: 1000px;
+        height: 800px;
+        background-color: rgb(243, 243, 243);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(10, 1fr);
+        gap: 10px;
+      }
+      .box1 {
+        display: grid;
+        background-color: bisque;
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 1;
+        grid-row-end: 6;
+        border-radius: 10px;
+      }
+      .post {
+        width: 200px;
+        height: 100px;
+        margin-bottom: 100px;
+        margin-top: -30px;
+        margin-left: 20px;
+      }
+      .create {
+        font-size: 40px;
+        margin-top: 40px;
+        margin-left: 20px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .violet {
+        color: violet;
+      }
+
+      .box2 {
+        display: grid;
+        grid-column-start: 2;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 5;
+        background-color: rgb(161, 97, 220);
+        border-radius: 10px;
+      }
+      .social {
+        font-size: 50px;
+        color: white;
+        margin-left: 50px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .yellow {
+        color: rgb(255, 176, 31);
+      }
+      .stars {
+        width: 200px;
+        height: 40px;
+        margin-left: 100px;
+        margin-top: -30px;
+      }
+      .grey {
+        color: rgb(237, 234, 224);
+        margin-left: 120px;
+        margin-top: 5px;
+        font-size: 20px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .box3 {
+        display: grid;
+        grid-column-start: 4;
+        grid-column-end: 5;
+        grid-row-start: 1;
+        grid-row-end: 8;
+        background-color: rgb(248, 180, 255);
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .shedule {
+        width: 250px;
+        height: 250px;
+        margin-left: 70px;
+      }
+      .shedulep {
+        font-size: 30px;
+        margin-left: 50px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .shedulep1 {
+        font-size: 20px;
+        margin-left: 50px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .box4 {
+        display: grid;
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 6;
+        grid-row-end: 11;
+        background-color: orange;
+        border-radius: 10px;
+      }
+      .ai {
+        width: 230px;
+        height: 230px;
+        margin-left: 20px;
+      }
+      .aip {
+        font-size: 30px;
+        margin-left: 20px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .grow {
+        width: 200px;
+        height: 200px;
+      }
+      .box5 {
+        display: grid;
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 5;
+        grid-row-end: 8;
+        background-color: white;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .platforms {
+        width: 270px;
+        height: 70px;
+        margin-left: 30px;
+      }
+      .manage {
+        font-size: 30px;
+        margin-left: 30px;
+        margin-top: -10px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .box6 {
+        display: grid;
+        grid-column-start: 3;
+        grid-column-end: 4;
+        grid-row-start: 5;
+        grid-row-end: 8;
+        background-color: orange;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .maintain {
+        font-size: 30px;
+        margin-left: 30px;
+        margin-top: 4px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .web {
+        width: 150px;
+        height: 150px;
+        margin-top: -10px;
+        margin-left: 30px;
+      }
+      .box7 {
+        display: grid;
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 8;
+        grid-row-end: 11;
+        background-color: white;
+        border-radius: 10px;
+      }
+      .number {
+        font-size: 50px;
+        margin-left: 30px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .audience1 {
+        font-size: 15px;
+        margin-left: 30px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .audience {
+        width: 150px;
+        height: 70px;
+        margin-left: 30px;
+      }
+      .box8 {
+        display: grid;
+        grid-column-start: 3;
+        grid-column-end: 5;
+        grid-row-start: 8;
+        grid-row-end: 11;
+        background-color: blueviolet;
+        border-radius: 10px;
+      }
+      .text {
+        font-size: 30px;
+        color: white;
+        margin-top: 30px;
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+      }
+      .growd {
+        display: flex;
+        flex-direction: row;
+        margin-top: 20px;
+        margin-left: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box1">
+        <p class="create">
+          Create and Shedule content <span class="violet">quicker</span>
+        </p>
+        <img src="assets/images/illustration-create-post.webp" class="post" />
+      </div>
+      <div class="box2">
+        <p class="social">
+          Social media <span class="yellow">10x </span><br />Faster with AI
+        </p>
+        <img src="assets/images/illustration-five-stars.webp" class="stars" />
+        <p class="grey">Over 4000 5 star reviews</p>
+      </div>
+      <div class="box3">
+        <p class="shedulep">
+          Shedule to<br />
+          social media
+        </p>
+        <img
+          src="assets/images/illustration-schedule-posts.webp"
+          class="shedule"
+        />
+        <p class="shedulep1">
+          Optimize post timings <br />to publish content at <br />the perfect
+          time for<br />
+          your audience
+        </p>
+      </div>
+      <div class="box4">
+        <p class="aip">Write your <br />content <br />using AI.</p>
+        <img src="assets/images/illustration-ai-content.webp" class="ai" />
+      </div>
+      <div class="box5">
+        <img
+          src="assets/images/illustration-multiple-platforms.webp"
+          class="platforms"
+        />
+        <p class="manage">
+          Manage<br />
+          multiple<br />
+          accounts and <br />platforms
+        </p>
+      </div>
+      <div class="box6">
+        <p class="maintain">
+          Maintain a <br />consistent<br />
+          posting <br />schedule.
+        </p>
+        <img
+          src="assets/images/illustration-consistent-schedule.webp"
+          class="web"
+        />
+      </div>
+      <div class="box7">
+        <span class="number">56%</span>
+        <p class="audience1">Faster audience growth</p>
+        <img
+          src="assets/images/illustration-audience-growth.webp"
+          class="audience"
+        />
+      </div>
+      <div class="box8">
+        <div class="growd">
+          <div class="img">
+            <img
+              src="assets/images/illustration-grow-followers.webp"
+              class="grow"
+            />
+          </div>
+          <div class="text">
+            Grow followers<br />
+            with non-stop <br />content.
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
